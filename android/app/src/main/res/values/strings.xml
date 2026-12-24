@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Capacitor Practice</string>
+    <string name="title_activity_main">Capacitor Practice</string>
+    <string name="package_name">com.rayan.capacitorpractice</string>
+    <string name="custom_url_scheme">com.rayan.capacitorpractice</string>
+</resources>
